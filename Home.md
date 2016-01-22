@@ -2,4 +2,4 @@
 
 German Pages 
 
-[[Erste Schritte im Biorobotics Lab | ger_first_steps]]
+[[Erste Schritte im Biorobotics Lab | Erste-Schritte]]
