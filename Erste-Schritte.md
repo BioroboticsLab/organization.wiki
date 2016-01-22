@@ -13,7 +13,7 @@ Für kurze Kommunikation bitte keine Emails, sondern Slack verwenden.
 
 https://fubioroboticslab.slack.com
 
-Admins: Leon, Ben
+Admins: [Leon](/berleon), [Ben](/nebw)
 
 ## Titel der Arbeit
 
