@@ -1,5 +1,3 @@
-# First Steps in Biorobotics Lab 
-
 ## Mailinglisten und Slack
 
 Schreibe Dich in in die Biorobotik-Liste ein: https://lists.fu-berlin.de/listinfo/biorobotics?&language=en
