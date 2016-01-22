@@ -6,10 +6,10 @@ Schreibe Dich in in die Biorobotik-Liste ein: https://lists.fu-berlin.de/listinf
 
 und in die jeweilige Projektliste:
 
-RoboFish: https://lists.fu-berlin.de/listinfo/robofish?&language=en
-BeesBook: https://lists.fu-berlin.de/listinfo/beesbook?&language=en
-NeuroCopter: https://lists.fu-berlin.de/listinfo/neurocopter?&language=en
-BioTracker: https://lists.fu-berlin.de/listinfo/biotracker/
+RoboFish: https://lists.fu-berlin.de/listinfo/robofish?&language=en  
+BeesBook: https://lists.fu-berlin.de/listinfo/beesbook?&language=en  
+NeuroCopter: https://lists.fu-berlin.de/listinfo/neurocopter?&language=en  
+BioTracker: https://lists.fu-berlin.de/listinfo/biotracker  
 
 Für kurze Kommunikation bitte keine Emails, sondern Slack verwenden. 
 
