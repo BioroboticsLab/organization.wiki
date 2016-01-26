@@ -1,5 +1,8 @@
 #Biorobotics Lab Wiki
 
-German Pages 
+Welcome on the GitHub pages of the Biorobotics Lab, a scientific workgroup at Free University Berlin.
 
-[[Erste Schritte im Biorobotics Lab | Erste-Schritte]]
+Learn more about our work here: http://biorobotics.mi.fu-berlin.de/wordpress/
+
+## Index of Projects on GitHub
+
