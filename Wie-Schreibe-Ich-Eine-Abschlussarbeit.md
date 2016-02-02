@@ -2,7 +2,7 @@
 
 ## Struktur! 
 
-**Man muss jede Arbeit grob in folgende Teile gliedern:**
+**Gliedere Deine Arbeit in folgende Teile:**
 
 1. Einleitung (Motivation der Arbeit, Einbettung in das jeweilige Projekt)
 2. State of the Art, Related work (Was gibt es schon, wie machen die das, was fehlt und warum musst Du das nochmal besser machen?)
@@ -11,21 +11,19 @@
 5. Diskussion (Was wurde geschafft, was nicht, warum nicht)
 6. Ausblick (Was kann man wie besser machen?)
 
-**Struktur der Abschnitte**
-Jeden Abschnitt kurz einleiten. Worum geht es jetzt?
-Jeden Abschnitt am Ende kurz zusammenfassen. Worum ging es gerade und was ist das Ergebnis? Was kommt jetzt im nächsten Abschnitt? Das kann in einem Halbsatz passieren.
+Wenn Deine Arbeit bisher gut gelaufen ist, solltest Du eine Reihe kurzer Zwischenreports haben, in denen Fragestellungen, Herangehensweise und Ergebnisse aufbereitet sind. Diese Inhalte musst Du nun in die obige Struktur bringen, bzw. Teile der Zwischenreports in die jeweiligen Sektionen einsortieren. Die Arbeit hat dann ein Gerüst, das Orientierung gibt für den Rest. 
 
 ## Abbildungen
 
-REICH bebildern. Ein Bild sagt 1000 Worte. Schemata, Fotos, Skizzen, Plots. Alles was ihr habt.
-REICH mit Text versehen. Das ist sehr wichtig. Keiner will im Fließtext nach der Beschreibung der Abbildung suchen. Es reicht nicht "Abbildung: Diagramm von X" zu schreiben! ALLES was in der Abbildung auftaucht oder zum Verständnis benötigt wird muss beschrieben werden. Besser eine Seite mit Abbildungstext als eine Seite Text zur Abbildung.
+REICH bebildern. Ein Bild sagt 1000 Worte. Schemata, Fotos, Skizzen, Plots. Alles was ihr habt. Wenn alles gut gegangen ist, habt ihr schon fertige Plots in den Zwischenreports - das spart Zeit!
+Die Bilder REICH mit Text versehen. Das ist sehr wichtig. Keiner will im Fließtext nach der Beschreibung der Abbildung suchen. Es reicht nicht "Abbildung: Diagramm von X" zu schreiben! ALLES was in der Abbildung auftaucht oder zum Verständnis benötigt wird muss beschrieben werden. Besser eine Seite mit Abbildungstext als eine Seite Text zur Abbildung.
 
 ## Ausdruck und Wortwahl
 
-Kurze Sätze!
-Keine Umgangssprache! Keine Poesie! 
-Keine Füllwörter oder Füllkonstruktionen! ("Wie man leicht sieht, ...")
-Keine Bewertungen, es sei denn man kann es belegen!
+* Kurze Sätze! 
+* Keine Umgangssprache! Keine Poesie! 
+* Keine Füllwörter oder Füllkonstruktionen! ("Wie man leicht sieht, ...")
+* Keine Bewertungen, es sei denn man kann es belegen! ("Der Algorithmus ist schlecht ..." --> "Der Algorithmus hat eine Recall-Rate von 15%") 
 
 ## Literatur
 
