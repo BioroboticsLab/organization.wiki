@@ -1,17 +1,25 @@
 ## Mailinglisten und Slack
 
-Schreibe Dich in in die Biorobotik-Liste ein: https://lists.fu-berlin.de/listinfo/biorobotics?&language=en
+Schreibe Dich in folgende Mailinglisten ein: 
 
-und in die jeweilige Projektliste:
+[Biorobotics Lab](https://lists.fu-berlin.de/listinfo/biorobotics?&language=en) - allgemeine Ankündigungen
 
-RoboFish: https://lists.fu-berlin.de/listinfo/robofish?&language=en  
-BeesBook: https://lists.fu-berlin.de/listinfo/beesbook?&language=en  
-NeuroCopter: https://lists.fu-berlin.de/listinfo/neurocopter?&language=en  
-BioTracker: https://lists.fu-berlin.de/listinfo/biotracker  
+plus die zu Deinem Thema passt:
 
-Für kurze Kommunikation bitte keine Emails, sondern Slack verwenden. 
+[RoboFish](https://lists.fu-berlin.de/listinfo/robofish?&language=en)
+[BeesBook](https://lists.fu-berlin.de/listinfo/beesbook?&language=en)  
+[NeuroCopter](https://lists.fu-berlin.de/listinfo/neurocopter?&language=en)  
+[BioTracker](https://lists.fu-berlin.de/listinfo/biotracker)
+
+Die Mailinglisten dienen eher offiziellen Announcements. Oft sind nicht nur die Entwickler, sonder auch unsere Projektpartner in den Mailinglisten.
+
+## Slack 
+
+Für kurze Kommunikation bitte keine Emails, sondern Slack verwenden. Hier gibt es meist schnellere Antworten auf Deine Fragen. Mit FU-Account anmelden unter:
 
 https://fubioroboticslab.slack.com
+
+Probleme, Fragen:
 
 Admins: [Leon](/berleon), [Ben](/nebw)
 
@@ -19,9 +27,9 @@ Admins: [Leon](/berleon), [Ben](/nebw)
 
 Trage Dich und Dein Thema hier ein: https://maserati.mi.fu-berlin.de/redmine/projects/brl/wiki/FinishedTheses_
 
-## Dropbox, Trello, Slack
+## Dropbox, Trello
 
-Lasse Dich von Deinen Teammitgliedern zum Dropbox-Ordner Deines Projektes hinzufügen. Sprich Tim an, er soll Dich zu einer passenden Trello-Karte hinzufügen. Benutze Slack, um mit den anderen in Kontakt zu bleiben und schnelle Antworten auf Deine Fragen zu bekommen. 
+Lasse Dich von Deinen Teammitgliedern zum Dropbox-Ordner Deines Projektes hinzufügen. Sprich Tim an, er soll Dich zu einer passenden Trello-Karte hinzufügen. 
 
 ## IDE / Toolchain / Entwicklungsumgebung
 
@@ -40,6 +48,5 @@ Lies [[hier | Ebenen Der Dokumentation]], wie Du Deine Arbeit dokumentieren muss
 ## Fast Da: Die Abschlussarbeit
 
 Lies [[hier | Wie Schreibe Ich Eine Abschlussarbeit]], wie man eine Abschlussarbeit schreibt. 
-
 
 
