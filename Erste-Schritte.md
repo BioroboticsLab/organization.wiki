@@ -25,12 +25,21 @@ Lasse Dich von Deinen Teammitgliedern zum Dropbox-Ordner Deines Projektes hinzuf
 
 ## IDE / Toolchain / Entwicklungsumgebung
 
-Jedes Projekt benutzt eigene Tools für die Entwicklung. Im jeweiligen Redmine-Projekt gibt es entsprechende Wiki-Seiten.
+Jedes Projekt benutzt eigene Tools für die Entwicklung. Im Projekt-Wiki stehen aktuelle Tutorials. 
+
+Was, es gibt keine aktuellen Tutorials? Dann bist DU der / die richtige, um ein neues zu erstellen! 
 
 ## Probezeit
 
 Macht mal einen kurzen Schnuppereinsatz in den Projekten mit, so könnt ihr sehen, ob ihr da gut rein passt. Erst nach der Schnupperzeit definieren wir ein Thema für die Abschlussarbeit. 
 
-## Schließrechte und Personal Data
+## Der Weg zum Ziel: Dokumentationsebenen
 
-Ihr bekommt für die Zeit Eurer Arbeit ein Schließmedium und entsprechende Schließrechte. Bitte Eure Transpondernummer (und am Besten auch Eure Handynummer) auf der [[Telefonnummern]]-Seite eintragen. 
+Lies [[hier | EbenenDerDokumentation]], wie Du Deine Arbeit dokumentieren musst, um effizient und im Zeitrahmen Deinen Abschluss zu schaffen. 
+
+## Fast Da: Die Abschlussarbeit
+
+Lies [[hier | WieSchreibeIchEineAbschlussarbeit]], wie man eine Abschlussarbeit schreibt. 
+
+
+
