@@ -6,9 +6,9 @@ Learn more about our work here: http://biorobotics.mi.fu-berlin.de/wordpress/
 
 ##Index of Projects on GitHub
 ###BioTracker::Open-Source Object Tracking Framework
-- BioTracker Core [biotracker_core](https://github.com/BioroboticsLab/biotracker_core)
-- BioTracker GUI [biotracker_gui](https://github.com/BioroboticsLab/biotracker_gui)
-- Docker files for BioTracker development [DockerFiles](https://github.com/BioroboticsLab/DockerFiles)
+- [biotracker_core](https://github.com/BioroboticsLab/biotracker_core)
+- [biotracker_gui](https://github.com/BioroboticsLab/biotracker_gui)
+- [DockerFiles](https://github.com/BioroboticsLab/DockerFiles)
 
 **Tracker Modules for BioTracker**
 - [biotracker_sampletracker](https://github.com/BioroboticsLab/biotracker_sampletracker)
