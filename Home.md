@@ -4,6 +4,8 @@ Welcome on the GitHub pages of the Biorobotics Lab, a scientific workgroup at Fr
 
 Learn more about our work here: http://biorobotics.mi.fu-berlin.de/wordpress/
 
+If you are a student starting your thesis work with us, [[start here | Erste Schritte]].
+
 ##Index of Projects on GitHub
 ###BioTracker::Open-Source Object Tracking Framework
 - [biotracker_core](https://github.com/BioroboticsLab/biotracker_core)
