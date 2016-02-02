@@ -35,11 +35,11 @@ Macht mal einen kurzen Schnuppereinsatz in den Projekten mit, so könnt ihr sehe
 
 ## Der Weg zum Ziel: Dokumentationsebenen
 
-Lies [[hier | EbenenDerDokumentation]], wie Du Deine Arbeit dokumentieren musst, um effizient und im Zeitrahmen Deinen Abschluss zu schaffen. 
+Lies [[hier | Ebenen Der Dokumentation]], wie Du Deine Arbeit dokumentieren musst, um effizient und im Zeitrahmen Deinen Abschluss zu schaffen. 
 
 ## Fast Da: Die Abschlussarbeit
 
-Lies [[hier | WieSchreibeIchEineAbschlussarbeit]], wie man eine Abschlussarbeit schreibt. 
+Lies [[hier | Wie Schreibe Ich Eine Abschlussarbeit]], wie man eine Abschlussarbeit schreibt. 
 
 
 
