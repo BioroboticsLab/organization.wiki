@@ -17,14 +17,21 @@ Learn more about our work here: http://biorobotics.mi.fu-berlin.de/wordpress/
 - [biotracker_basetracker](https://github.com/BioroboticsLab/biotracker_basetracker)
 
 ###BeesBook: Tracking All Bees in a Colony
-- [biotracker_beesbook](https://github.com/BioroboticsLab/biotracker_beesbook)
-- [deeplocalizer_tagger](https://github.com/BioroboticsLab/deeplocalizer_tagger)
-- [bb_imageanalysis](https://github.com/BioroboticsLab/bb_imageanalysis)
-- [waggle-dance-classification](https://github.com/BioroboticsLab/waggle-dance-classification)
 - [pipeline](https://github.com/BioroboticsLab/pipeline)
+- [bb_imageanalysis](https://github.com/BioroboticsLab/bb_imageanalysis)
 - [parameteroptimization](https://github.com/BioroboticsLab/parameteroptimization)
+- [bb_dataimport](https://github.com/BioroboticsLab/bb_dataimport)
+- [groundtruthConvert](https://github.com/BioroboticsLab/groundtruthConvert)
+
+**DeepLocalizer**
+- [deeplocalizer_tagger](https://github.com/BioroboticsLab/deeplocalizer_tagger)
 - [deeplocalizer_models](https://github.com/BioroboticsLab/deeplocalizer_models)
 - [deeplocalizer_data](https://github.com/BioroboticsLab/deeplocalizer_data)
 - [deeplocalizer_classifier](https://github.com/BioroboticsLab/deeplocalizer_classifier)
-- [bb_dataimport](https://github.com/BioroboticsLab/bb_dataimport)
-- [groundtruthConvert](https://github.com/BioroboticsLab/groundtruthConvert)
+
+**Waggle Dance Classification**
+- [waggle-dance-classification](https://github.com/BioroboticsLab/waggle-dance-classification)
+
+
+
+
