@@ -29,7 +29,9 @@ Trage Dich und Dein Thema hier ein: https://maserati.mi.fu-berlin.de/redmine/pro
 
 ## Dropbox, Trello
 
-Lasse Dich von Deinen Teammitgliedern zum Dropbox-Ordner Deines Projektes hinzufügen. Sprich Tim an, er soll Dich zu einer passenden Trello-Karte hinzufügen. 
+Lasse Dich von Deinen Teammitgliedern zum Dropbox-Ordner Deines Projektes hinzufügen. 
+
+Sprich Tim an, er soll Dich zu einer passenden Trello-Karte hinzufügen. Hier werden Deine Meilensteine verwaltet und abgehakt. 
 
 ## IDE / Toolchain / Entwicklungsumgebung
 
