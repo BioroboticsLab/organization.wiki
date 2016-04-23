@@ -34,7 +34,7 @@ familiar with docker.
 ```
 - /home             1TB
 - /var              2.1TB       - Reserved for PostgreSQL Database
-- /mnt/storage      5TB         - NAS for big files, where low latency is ok
+- /mnt/storage      5TB         - NAS for big files, where high latency is ok
 ```
 
 ## Administration
