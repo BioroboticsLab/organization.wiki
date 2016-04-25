@@ -20,9 +20,9 @@ on how to create a ssh key.
 
 
 Docker is used to keep main system clean and the work spaces separated.
-Have a lock at our maintained
-[DockerFiles](https://github.com/BioroboticsLab/DockerFiles).  You will find
-there more info which docker files is suitable for your use case.
+Have a look at our maintained
+[DockerFiles](https://github.com/BioroboticsLab/DockerFiles).  There you will find
+ more info about which docker files are suitable for your use case.
 
 Checkout the docker
 [documentation](https://docs.docker.com/engine/userguide/basics/) if you are not
