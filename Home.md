@@ -13,10 +13,12 @@ If you are a student starting your thesis work with us, [[start here | Erste Sch
 - [DockerFiles](https://github.com/BioroboticsLab/DockerFiles)
 
 **Tracker Modules for BioTracker**
+- [biotracker_basetracker](https://github.com/BioroboticsLab/biotracker_basetracker)
 - [biotracker_sampletracker](https://github.com/BioroboticsLab/biotracker_sampletracker)
 - [biotracker_pytracker](https://github.com/BioroboticsLab/biotracker_pytracker)
 - [biotracker_beesbook](https://github.com/BioroboticsLab/biotracker_beesbook)
-- [biotracker_basetracker](https://github.com/BioroboticsLab/biotracker_basetracker)
+- [biotracker_lucasKanade](https://github.com/BioroboticsLab/biotracker_lucasKanade)
+- [biotracker_cameraCalibration](https://github.com/BioroboticsLab/biotracker_cameraCalibration)
 
 ###BeesBook: Tracking All Bees in a Colony
 - [pipeline](https://github.com/BioroboticsLab/pipeline)
