@@ -24,8 +24,7 @@ Probleme, Fragen:
 Admins: [Leon](/berleon), [Ben](/nebw)
 
 ## Titel der Arbeit
-
-Trage Dich und Dein Thema hier ein: https://maserati.mi.fu-berlin.de/redmine/projects/brl/wiki/FinishedTheses_
+Trage Dich und Dein Thema [hier](https://github.com/BioroboticsLab/organization/wiki/ThesesInBioroboticsLab) ein:
 
 ## Dropbox, Trello
 
