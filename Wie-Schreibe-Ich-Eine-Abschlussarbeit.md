@@ -1,5 +1,12 @@
 # Wie schreibe ich eine Abschlussarbeit?
 
+## Titel
+
+* Schreibe fünf Keywords in Dein Google Doc
+* Arrangiere sie in einen sinnvollen Satz (Füllwörter benutzen)
+* Ich gebe Feedback.
+* Fertig!
+
 ## Struktur! 
 
 **Gliedere Deine Arbeit in folgende Teile:**
