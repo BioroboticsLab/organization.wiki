@@ -23,14 +23,16 @@ Probleme, Fragen:
 
 Admins: [Leon](/berleon), [Ben](/nebw)
 
+## Github und Gitlab
+
+Alle offenen Entwicklungen liegen auf github. Alle privaten Entwicklungen auf git.imp.fu-berlin.de. 
+
 ## Titel der Arbeit
 Trage Dich und Dein Thema [hier](https://github.com/BioroboticsLab/organization/wiki/ThesesInBioroboticsLab) ein:
 
-## Dropbox, Trello
+## Dropbox
 
 Lasse Dich von Deinen Teammitgliedern zum Dropbox-Ordner Deines Projektes hinzufügen. 
-
-Sprich Tim an, er soll Dich zu einer passenden Trello-Karte hinzufügen. Hier werden Deine Meilensteine verwaltet und abgehakt. 
 
 ## IDE / Toolchain / Entwicklungsumgebung
 
