@@ -24,6 +24,7 @@
 |ongoing	|Angelika Szengel	|Interaktive Rekrutierungsverhalten für Robofish|
 |ongoing	|Jurek Müller	|Funktionale und neuronal Implementation eines Modells zur Bienennavigation|
 |ongoing	|Benjamin Wild	|BeesBook Computer Vision|
+|ongoing	|Lukas Kairies	|Deep Autoencoder|
 |2016	|Pia Behl	|Bienenpersönlichkeiten|
 
 #Bachelor Theses
@@ -67,4 +68,3 @@
 |ongoing	|Franziska Bönisch	|Spark|
 |2016	|Katharina Hanßen	|Bienenpersönlichkeiten|
 |ongoing	|Oliver Hanßen	|NeuroRover|
-|ongoing	|Lukas Kairies	|Deep Autoencoder|
