@@ -41,6 +41,15 @@ familiar with docker.
 
 Current administrator of flip is [ben](https://github.com/nebw).
 
+### Restart policy
+Announce flip downtime on the #flip slack channel.
+wait 15 minutes. Check if you can connect from another pc or connection.
+If nobody raises concerns, reboot flip, else agree over slack on the further procedure.
+If anybody announced on the #flip slack channel that she needs flip to be running no matter what, flip
+will not be rebooted.
+
+With this procedure flip can be restarted fast and still no work should be lost.
+
 ### Add new user
 
 There exists a utility script to create new users:
