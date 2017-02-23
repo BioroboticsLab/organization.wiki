@@ -34,6 +34,10 @@ Trage Dich und Dein Thema [hier](https://github.com/BioroboticsLab/organization/
 
 Lasse Dich von Deinen Teammitgliedern zum Dropbox-Ordner Deines Projektes hinzufügen. 
 
+## Zotero
+
+Wir verwalten unsere Literatur in [Zotero](https://www.zotero.org/groups/bioroboticslab). Tim kann Dich hinzufügen.  
+
 ## IDE / Toolchain / Entwicklungsumgebung
 
 Jedes Projekt benutzt eigene Tools für die Entwicklung. Im Projekt-Wiki stehen aktuelle Tutorials. 
