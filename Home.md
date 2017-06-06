@@ -1,4 +1,4 @@
-#Biorobotics Lab Wiki
+# Biorobotics Lab Wiki
 
 Welcome on the GitHub pages of the Biorobotics Lab, a scientific workgroup at Free University Berlin.
 
@@ -6,8 +6,8 @@ Learn more about our work here: http://biorobotics.mi.fu-berlin.de/wordpress/
 
 If you are a student starting your thesis work with us, [[start here | Erste Schritte]].
 
-##Index of Projects on GitHub
-###BioTracker::Open-Source Object Tracking Framework
+## Index of Projects on GitHub
+### BioTracker::Open-Source Object Tracking Framework
 - [biotracker_core](https://github.com/BioroboticsLab/biotracker_core)
 - [biotracker_gui](https://github.com/BioroboticsLab/biotracker_gui)
 - [DockerFiles](https://github.com/BioroboticsLab/DockerFiles)
@@ -20,7 +20,7 @@ If you are a student starting your thesis work with us, [[start here | Erste Sch
 - [biotracker_lucasKanade](https://github.com/BioroboticsLab/biotracker_lucasKanade)
 - [biotracker_cameraCalibration](https://github.com/BioroboticsLab/biotracker_cameraCalibration)
 
-###BeesBook: Tracking All Bees in a Colony
+### BeesBook: Tracking All Bees in a Colony
 - [pipeline](https://github.com/BioroboticsLab/pipeline)
 - [bb_imageanalysis](https://github.com/BioroboticsLab/bb_imageanalysis)
 - [parameteroptimization](https://github.com/BioroboticsLab/parameteroptimization)
