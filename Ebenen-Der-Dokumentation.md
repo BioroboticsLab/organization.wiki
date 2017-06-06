@@ -34,4 +34,4 @@ Bitte unbedingt achten auf:
 
 ## Abschlussarbeit
 
-Diese Ebene stellt den formalen Teil Eurer Arbeit dar. Bitte [[hier | WieSchreibeIchEineAbschlussarbeit]] schauen.
+Diese Ebene stellt den formalen Teil Eurer Arbeit dar. Bitte [[hier | Wie Schreibe Ich Eine Abschlussarbeit]] schauen.
