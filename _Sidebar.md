@@ -1,4 +1,5 @@
-## [[Home | Home]]
+[[Home | Home]]
+|:---|
 ---
 |Thesis|
 |:---|
@@ -6,7 +7,7 @@
 |[[Ebenen der Dokumentation | Ebenen der Dokumentation]]|
 |[[Wie schreibe ich eine Abschlussarbeit | Wie Schreibe Ich Eine Abschlussarbeit]]|
 |[[Abschlussarbeiten| ThesesInBioroboticsLab]]|
-
+---
 |Misc|
 |:---|
 |[[Plattformen | Plattformen]]|
