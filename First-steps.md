@@ -1,4 +1,33 @@
-## Mailinglisten und Slack
+## Dein Thema finden und die Arbeit beginnen
+
+### Probezeit
+
+Macht mal einen kurzen Schnuppereinsatz in den Projekten mit, so könnt ihr sehen, ob ihr da gut rein passt. Erst nach der Schnupperzeit definieren wir ein Thema für die Abschlussarbeit. 
+
+### Titel der Arbeit
+Falls du ein Thema gefunden hast, trage Dich und Dein Thema [[hier|ThesesInBioroboticsLab]] ein.
+
+### Der Weg zum Ziel: Dokumentationsebenen
+
+Lies [[hier | Ebenen Der Dokumentation]], wie Du Deine Arbeit dokumentieren musst, um effizient und im Zeitrahmen Deinen Abschluss zu schaffen. 
+
+### Fast Da: Die Abschlussarbeit
+
+Lies [[hier | Wie Schreibe Ich Eine Abschlussarbeit]], wie man eine Abschlussarbeit schreibt. 
+
+## Kommunikation
+
+### Slack 
+
+Für kurze Kommunikation bitte keine Emails, sondern Slack verwenden. Hier gibt es meist schnellere Antworten auf Deine Fragen. Mit FU-Account anmelden unter:
+
+https://fubioroboticslab.slack.com
+
+Probleme, Fragen:
+
+Admins: [Leon](/berleon), [Ben](/nebw)
+
+### Mailinglisten
 
 Schreibe Dich in folgende Mailinglisten ein: 
 
@@ -13,47 +42,24 @@ plus die zu Deinem Thema passt:
 
 Die Mailinglisten dienen eher offiziellen Announcements. Oft sind nicht nur die Entwickler, sonder auch unsere Projektpartner in den Mailinglisten.
 
-## Slack 
+## Code, Daten, Tools, Literatur
 
-Für kurze Kommunikation bitte keine Emails, sondern Slack verwenden. Hier gibt es meist schnellere Antworten auf Deine Fragen. Mit FU-Account anmelden unter:
-
-https://fubioroboticslab.slack.com
-
-Probleme, Fragen:
-
-Admins: [Leon](/berleon), [Ben](/nebw)
-
-## Github und Gitlab
+### Github und Gitlab
 
 Alle offenen Entwicklungen liegen auf github. Alle privaten Entwicklungen auf git.imp.fu-berlin.de. 
 
-## Titel der Arbeit
-Trage Dich und Dein Thema [hier](https://github.com/BioroboticsLab/organization/wiki/ThesesInBioroboticsLab) ein:
-
-## Dropbox
+### Dropbox
 
 Lasse Dich von Deinen Teammitgliedern zum Dropbox-Ordner Deines Projektes hinzufügen. 
 
-## Zotero
+### Zotero
 
 Wir verwalten unsere Literatur in [Zotero](https://www.zotero.org/groups/bioroboticslab). Tim kann Dich hinzufügen.  
 
-## IDE / Toolchain / Entwicklungsumgebung
+### IDE / Toolchain / Entwicklungsumgebung
 
 Jedes Projekt benutzt eigene Tools für die Entwicklung. Im Projekt-Wiki stehen aktuelle Tutorials. 
 
 Was, es gibt keine aktuellen Tutorials? Dann bist DU der / die richtige, um ein neues zu erstellen! 
-
-## Probezeit
-
-Macht mal einen kurzen Schnuppereinsatz in den Projekten mit, so könnt ihr sehen, ob ihr da gut rein passt. Erst nach der Schnupperzeit definieren wir ein Thema für die Abschlussarbeit. 
-
-## Der Weg zum Ziel: Dokumentationsebenen
-
-Lies [[hier | Ebenen Der Dokumentation]], wie Du Deine Arbeit dokumentieren musst, um effizient und im Zeitrahmen Deinen Abschluss zu schaffen. 
-
-## Fast Da: Die Abschlussarbeit
-
-Lies [[hier | Wie Schreibe Ich Eine Abschlussarbeit]], wie man eine Abschlussarbeit schreibt. 
 
 
