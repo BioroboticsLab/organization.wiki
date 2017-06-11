@@ -1,4 +1,4 @@
-#Master Theses
+# Master Theses
 |Jahr	|Name	|Titel|
 |-------|-------|-----|
 |2009	|Michael Oertel	|Entwicklung und Aufbau eines biomimetischen Bienenroboters zur Erforschung des Bienentanzes|
@@ -27,7 +27,7 @@
 |ongoing	|Lukas Kairies	|Deep Autoencoder|
 |2016	|Pia Behl	|Bienenpersönlichkeiten|
 
-#Bachelor Theses
+# Bachelor Theses
 |Jahr	|Name	|Titel|
 |-------|-------|-----|
 |2008	|Nico Schmidt	|Tracking von Honigbienen mittels Active Appearance Models|
