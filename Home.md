@@ -2,9 +2,8 @@
 
 Welcome on the GitHub pages of the Biorobotics Lab, a scientific workgroup at Free University Berlin.
 
-Learn more about our work here: http://biorobotics.mi.fu-berlin.de/wordpress/ and here http://berlinbiorobotics.blog/
+Learn more about our work here: http://biorobotics.mi.fu-berlin.de/wordpress/ and here http://berlinbiorobotics.blog/.
 
-If you are a student starting your thesis work with us, [[start here | Erste Schritte]].
+If you are interested in our different GitHub projects, you can find them indexed [[here | Index of GitHub projects]].
 
-## Contact
-Prof. Dr. Tim Landgraf - tim.landgraf@fu-berlin.de
+If you are a student intending to start your thesis work with us, [[start here | Erste Schritte]].
