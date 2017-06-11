@@ -3,7 +3,7 @@
 ---
 |Thesis|
 |:---|
-|[[Erste Schritte | Erste Schritte]]|
+|[[First steps | First steps]]|
 |[[Ebenen der Dokumentation | Ebenen der Dokumentation]]|
 |[[Wie schreibe ich eine Abschlussarbeit | Wie Schreibe Ich Eine Abschlussarbeit]]|
 |[[Abschlussarbeiten| ThesesInBioroboticsLab]]|
