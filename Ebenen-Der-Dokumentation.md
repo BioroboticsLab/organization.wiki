@@ -18,13 +18,13 @@ Bitte erstellt im Wiki eine neue Seite auf der ihr alles relevante Eurer Arbeit 
 
 ## Meilensteine und Meilenstein-Reports
 
-Wir legen miteinander eine Meilenstein-Liste im Trello an. Diese enthalten Punkte, die ihr nacheinander bearbeitet und abhakt. Nach Fertigstellung eines Meilensteines schreibt ihr in ein separates Dokument einen Bericht, der beinhaltet:
+Wir legen miteinander eine Meilenstein-Liste im als Google-Doc an. Diese enthalten Punkte, die ihr nacheinander bearbeitet und abhakt. Nach und während der Fertigstellung eines Meilensteines schreibt ihr ein Bericht in das Dokument, welches beinhaltet:
 
 * WAS sollte gemacht werden, WAS war die Fragestellung
 * WIE bist Du vorgegangen zur Lösung der Aufgabe
 * WAS kam heraus? WAS für Änderungen an der Meilensteinplanung müssen wir eventuell machen?
 
-Diese Kurzreports (1-2 Seiten) stellen einerseits einen roten Faden für Eure Abschlussarbeit dar. Andererseits können alle Beteiligten sich hier ein schnelles Update holen, welches die meist knappen Trello-Tasks nur unzureichend schaffen.  
+Diese Kurzreports (1-2 Seiten) stellen einerseits einen roten Faden für Eure Abschlussarbeit dar. Andererseits können alle Beteiligten sich hier ein schnelles Update holen. 
 
 Bitte unbedingt achten auf:
 
