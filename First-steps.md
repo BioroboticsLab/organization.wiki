@@ -19,7 +19,7 @@ Lies [[hier | Wie Schreibe Ich Eine Abschlussarbeit]], wie man eine Abschlussarb
 
 ### Slack 
 
-Für kurze Kommunikation bitte keine Emails, sondern Slack verwenden. Hier gibt es meist schnellere Antworten auf Deine Fragen. Mit FU-Account anmelden unter:
+Für kurze Kommunikation bitte keine Emails, sondern Slack verwenden. Hier gibt es meist schnellere Antworten auf Deine Fragen. Mit FU-Email-Adresse anmelden unter:
 
 https://fubioroboticslab.slack.com
 
