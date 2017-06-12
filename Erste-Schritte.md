@@ -5,11 +5,11 @@
 Macht mal einen kurzen Schnuppereinsatz in den Projekten mit, so könnt ihr sehen, ob ihr da gut rein passt. Erst nach der Schnupperzeit definieren wir ein Thema für die Abschlussarbeit. 
 
 ### Titel der Arbeit
-Falls du ein Thema gefunden hast, trage Dich und Dein Thema [[hier|ThesesInBioroboticsLab]] ein.
+Falls du ein Thema gefunden hast, trage dich und dein Thema [[hier|ThesesInBioroboticsLab]] ein.
 
 ### Der Weg zum Ziel: Dokumentationsebenen
 
-Lies [[hier | Ebenen Der Dokumentation]], wie Du Deine Arbeit dokumentieren musst, um effizient und im Zeitrahmen Deinen Abschluss zu schaffen. 
+Lies [[hier | Ebenen Der Dokumentation]], wie du deine Arbeit dokumentieren musst, um effizient und im Zeitrahmen deinen Abschluss zu schaffen. 
 
 ### Fast Da: Die Abschlussarbeit
 
@@ -50,15 +50,15 @@ Alle offenen Entwicklungen liegen auf github. Alle privaten Entwicklungen auf gi
 
 ### Dropbox
 
-Lasse Dich von Deinen Teammitgliedern zum Dropbox-Ordner Deines Projektes hinzufügen. 
+Lasse dich von deinen Teammitgliedern zum Dropbox-Ordner deines Projektes hinzufügen. 
 
 ### Zotero
 
-Wir verwalten unsere Literatur in [Zotero](https://www.zotero.org/groups/bioroboticslab). Tim kann Dich hinzufügen.  
+Wir verwalten unsere Literatur in [Zotero](https://www.zotero.org/groups/bioroboticslab). Tim kann dich hinzufügen.  
 
 ### IDE / Toolchain / Entwicklungsumgebung
 
-Jedes Projekt benutzt eigene Tools für die Entwicklung. Im Projekt-Wiki stehen aktuelle Tutorials. 
+Jedes Projekt benutzt eigene Tools für die Entwicklung. Im jeweiligen Projekt-Wiki stehen aktuelle Tutorials. 
 
 Was, es gibt keine aktuellen Tutorials? Dann bist DU der / die richtige, um ein neues zu erstellen! 
 
