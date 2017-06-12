@@ -6,7 +6,7 @@
 |[[Erste Schritte | Erste Schritte]]|
 |[[Ebenen der Dokumentation | Ebenen der Dokumentation]]|
 |[[Wie schreibe ich eine Abschlussarbeit | Wie Schreibe Ich Eine Abschlussarbeit]]|
-|[[Abschlussarbeiten| ThesesInBioroboticsLab]]|
+|[[ abgeschlossene Abschlussarbeiten| ThesesInBioroboticsLab]]|
 ---
 |Misc|
 |:---|
