@@ -5,7 +5,7 @@
 Macht mal einen kurzen Schnuppereinsatz in den Projekten mit, so könnt ihr sehen, ob ihr da gut rein passt. Erst nach der Schnupperzeit definieren wir ein Thema für die Abschlussarbeit. 
 
 ### Titel der Arbeit
-Falls du ein Thema gefunden hast, trage dich und dein Thema [[hier|ThesesInBioroboticsLab]] ein.
+Falls du ein Thema gefunden hast, wird Tim dich und dein Thema in sein Spreadsheet eintragen
 
 ### Der Weg zum Ziel: Dokumentationsebenen
 
