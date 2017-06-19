@@ -6,7 +6,7 @@ Bitte dokumentiert Eure Arbeit auf folgenden drei Ebenen:
 
 Bitte kommentiert Euren Code mit Sorgfalt. Dabei ist es sicherlich nicht notwendig jede Zeile zu kommentieren. Jede "logische Einheit" sollte aber gut (d.h. ruhig auch mit mehr als einer Zeile) beschrieben werden.
 
-Beachtet bitte auch unsere [[CodingConventions | Coding Conventions]].
+Beachtet bitte auch unsere [[Coding Conventions | Coding Conventions]].
 
 ## Wiki
 
