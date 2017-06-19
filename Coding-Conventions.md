@@ -1,5 +1,3 @@
-# Coding Conventions
-
 Um den Quellcode in einem einheitlichen Stil zu halten, ist die 
 Festlegung einer "Coding Convention":http://de.wikipedia.org/wiki/Programmierstil 
 (Programmierstil) von Nöten. Dies bedarf einer Diskussion und eines Konsens, 
