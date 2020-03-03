@@ -17,30 +17,17 @@ Lies [[hier | Wie Schreibe Ich Eine Abschlussarbeit]], wie man eine Abschlussarb
 
 ## Kommunikation
 
-### Slack 
+### Mattermost
 
-Für kurze Kommunikation bitte keine Emails, sondern Slack verwenden. Hier gibt es meist schnellere Antworten auf Deine Fragen. Mit FU-Email-Adresse anmelden unter:
+Wir verwenden Mattermost für möglichst alle asynchrone Kommunikation. Ihr findet die Webanwendung unter
 
-https://fubioroboticslab.slack.com
+https://mattermost.imp.fu-berlin.de/biorobotics
+
+Login mit eurem normalen FU/Zedat Zugangsdaten (Login via GitLab).
 
 Probleme, Fragen:
 
 Admins: [Leon](/berleon), [Ben](/nebw)
-
-### Mailinglisten
-
-Schreibe Dich in folgende Mailinglisten ein: 
-
-[Biorobotics Lab](https://lists.fu-berlin.de/listinfo/biorobotics?&language=en) - allgemeine Ankündigungen
-
-plus die zu Deinem Thema passt:
-
-[RoboFish](https://lists.fu-berlin.de/listinfo/robofish?&language=en)
-[BeesBook](https://lists.fu-berlin.de/listinfo/beesbook?&language=en)  
-[NeuroCopter](https://lists.fu-berlin.de/listinfo/neurocopter?&language=en)  
-[BioTracker](https://lists.fu-berlin.de/listinfo/biotracker)
-
-Die Mailinglisten dienen eher offiziellen Announcements. Oft sind nicht nur die Entwickler, sonder auch unsere Projektpartner in den Mailinglisten.
 
 ## Code, Daten, Tools, Literatur
 
